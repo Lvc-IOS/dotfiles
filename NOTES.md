@@ -26,3 +26,4 @@ Short notes and tips I collect while working on this.
 - **2026-11-27** — nvim: `:Lazy sync` after updating plugins, `:checkhealth` if LSP misbehaves
 - **2026-11-27** — kitty: JetBrains Mono Nerd Font needed for waybar/nvim icons
 - **2026-11-29** — nvim: Telescope `live_grep` needs ripgrep installed
+- **2026-11-29** — hyprland: `hyprctl reload` after editing hyprland.conf
