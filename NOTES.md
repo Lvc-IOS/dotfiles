@@ -28,3 +28,4 @@ Short notes and tips I collect while working on this.
 - **2026-11-29** — nvim: Telescope `live_grep` needs ripgrep installed
 - **2026-11-29** — hyprland: `hyprctl reload` after editing hyprland.conf
 - **2026-11-30** — kitty: `ctrl+shift+f2` opens the config, `ctrl+shift+f5` reloads it
+- **2026-12-01** — arch: `reflector --country Italy --sort rate --save /etc/pacman.d/mirrorlist`
