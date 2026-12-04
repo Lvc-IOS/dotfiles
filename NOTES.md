@@ -31,3 +31,4 @@ Short notes and tips I collect while working on this.
 - **2026-12-01** — arch: `reflector --country Italy --sort rate --save /etc/pacman.d/mirrorlist`
 - **2026-12-02** — zsh: `setopt hist_ignore_space` — prefix a command with space to keep it out of history
 - **2026-12-03** — nvim: Telescope `live_grep` needs ripgrep installed
+- **2026-12-04** — kitty: JetBrains Mono Nerd Font needed for waybar/nvim icons
