@@ -33,3 +33,4 @@ Short notes and tips I collect while working on this.
 - **2026-12-03** — nvim: Telescope `live_grep` needs ripgrep installed
 - **2026-12-04** — kitty: JetBrains Mono Nerd Font needed for waybar/nvim icons
 - **2026-12-05** — waybar: `killall -SIGUSR2 waybar` reloads the config without restarting
+- **2026-12-06** — zsh: fzf `ctrl+r` for history search, `ctrl+t` for files
