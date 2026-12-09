@@ -37,3 +37,4 @@ Short notes and tips I collect while working on this.
 - **2026-12-07** — kitty: `ctrl+shift+f2` opens the config, `ctrl+shift+f5` reloads it
 - **2026-12-07** — nvim: `:Lazy sync` after updating plugins, `:checkhealth` if LSP misbehaves
 - **2026-12-08** — nvim: Telescope `live_grep` needs ripgrep installed
+- **2026-12-09** — nvim: Telescope `live_grep` needs ripgrep installed
