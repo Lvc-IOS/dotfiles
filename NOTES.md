@@ -39,3 +39,4 @@ Short notes and tips I collect while working on this.
 - **2026-12-08** — nvim: Telescope `live_grep` needs ripgrep installed
 - **2026-12-09** — nvim: Telescope `live_grep` needs ripgrep installed
 - **2026-12-10** — kitty: JetBrains Mono Nerd Font needed for waybar/nvim icons
+- **2026-12-11** — nvim: Telescope `live_grep` needs ripgrep installed
