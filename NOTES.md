@@ -42,3 +42,4 @@ Short notes and tips I collect while working on this.
 - **2026-12-11** — nvim: Telescope `live_grep` needs ripgrep installed
 - **2026-12-13** — zsh: fzf `ctrl+r` for history search, `ctrl+t` for files
 - **2026-12-14** — hyprland: `hyprctl clients` to find the right class for window rules
+- **2026-12-14** — kitty: `ctrl+shift+f2` opens the config, `ctrl+shift+f5` reloads it
