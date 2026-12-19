@@ -45,3 +45,4 @@ Short notes and tips I collect while working on this.
 - **2026-12-14** — kitty: `ctrl+shift+f2` opens the config, `ctrl+shift+f5` reloads it
 - **2026-12-15** — nvim: Telescope `live_grep` needs ripgrep installed
 - **2026-12-18** — waybar: `killall -SIGUSR2 waybar` reloads the config without restarting
+- **2026-12-19** — nvim: `:Lazy sync` after updating plugins, `:checkhealth` if LSP misbehaves
